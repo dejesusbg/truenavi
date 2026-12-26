@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-<p align="center"><b>Say where you’re going, and it reads you the way out loud.</b><br>The prototype of a navigation app for blind people.</p>
+<p align="center"><b>Say where you’re going, and it reads you the way out loud.</b><br>A project for blind people on my university’s campus.</p>
 
 <p align="center">
   <img src="home.jpg" width="230" alt="TrueNavi asks “hola, soy truenavi, ¿a dónde vamos hoy?” and hears “edificio bienestar”.">
@@ -13,12 +13,8 @@
   <img src="navigation.jpg" width="230" alt="A route on the map of Universidad del Magdalena. TrueNavi says “go straight, 118 meters”.">
 </p>
 
-
-TrueNavi asks where you want to go, listens, and reads you the way. You don't need to look at the screen or find a button.
-
-> [!WARNING]
-> **Don't use it to walk somewhere yet.** It doesn't follow you: it always starts from the same place, and reads the instructions one after
-> another, whether you've moved or not.
+TrueNavi is a project to help blind people get around the campus of Universidad del Magdalena, in Colombia. It asks where you want to go, listens, and
+reads you the way. You don't need to look at the screen or find a button.
 
 ## What it's like
 
@@ -76,7 +72,7 @@ Then:
 
 ## Is it safe?
 
-- It's a prototype. It doesn't know where you are while you walk.
+- It reads the instructions one after another. It doesn't know where you are while you walk.
 - It only knows the places and paths someone drew. It can't see traffic, crossings, stairs or anything in your way.
 - It needs your location and your microphone. It asks for both.
 - The browser inside the app turns your voice into text, so it may send it to Google or Apple. The weather comes from [Open-Meteo](https://open-meteo.com).
@@ -84,11 +80,11 @@ Then:
 
 ## Questions
 
-**Does it work in my city?** Only where someone has drawn the map. The one in the pictures is Universidad del Magdalena, in Colombia.
+**Does it work outside the campus?** Yes, anywhere someone draws the map.
 
 **Why does it say there's no route?** The two places aren't connected on the map. Join them on the website.
 
-**Where does it start from?** From a fixed point in the code. To use your real position, change the line marked `development` for the one marked `production` in
+**Where does it start from?** From a fixed point on the campus, written in the code. To use your real position, change the line marked `development` for the one marked `production` in
 [`navigation.ts`](native/utils/flow/navigation.ts).
 
 **Can I change my answers later?** Yes, in the app's settings. You can also start over from there.

@@ -6,7 +6,7 @@
 
 ### Native Application (Voice-Controlled Navigation)
 
-It's a prototype: it starts from a fixed point, and reads the instructions one after another without following the person.
+It starts from a fixed point, and reads the instructions one after another without following the person.
 
 -   **Conversational Flow**: A state-driven conversational UI to guide users through setting up navigation.
 -   **Voice Recognition**: Utilizes a hidden WebView with the `webkitSpeechRecognition` API for continuous and accurate voice command recognition.
