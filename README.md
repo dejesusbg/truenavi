@@ -5,7 +5,7 @@
   </picture>
 </h1>
 
-<p align="center"><b>Say where you’re going, and it guides you there out loud.</b><br>The prototype of a navigation app for blind people.</p>
+<p align="center"><b>Say where you’re going, and it reads you the way out loud.</b><br>The prototype of a navigation app for blind people.</p>
 
 <p align="center">
   <img src="home.jpg" width="230" alt="TrueNavi asks “hola, soy truenavi, ¿a dónde vamos hoy?” and hears “edificio bienestar”.">
