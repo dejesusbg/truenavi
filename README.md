@@ -97,3 +97,5 @@ Then:
 
 You can [see how it works inside](docs/details.md), or [open an issue](https://github.com/dejesusbg/truenavi/issues). Making it follow the person as they walk is what it needs the most. If you use a screen reader or a cane, your
 opinion helps the most.
+
+[MIT license](LICENSE)
